@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "recongraph-cli"
+version = "1.0.0"
+description = "Lightweight Terminal OSINT Entity Relationship Graph Investigation Engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "ReconGraph Team"}
+]
+keywords = ["osint", "reconnaissance", "graph", "security", "investigation", "cli", "dns", "whois", "geolocation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Security Researchers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Internet",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+recongraph = "recongraph_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/ReconGraph-CLI"
+Repository = "https://github.com/gitstq/ReconGraph-CLI"
+Issues = "https://github.com/gitstq/ReconGraph-CLI/issues"
+
+[tool.setuptools.packages.find]
+include = ["recongraph_cli*"]
+
+[tool.setuptools.package-data]
+recongraph_cli = ["**/*.py"]
